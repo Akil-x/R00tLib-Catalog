@@ -1,0 +1,15 @@
+*.session
+*.session-journal
+__pycache__/
+*.tmp
+*.pdf
+*.zip
+.env
+extract_books.py
+BOOKS.json
+test_*.py
+inspect_*.py
+check_*.py
+modal_*.py
+sanitize_*.py
+*.bak
